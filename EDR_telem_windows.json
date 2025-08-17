@@ -21,7 +21,8 @@
     "Trellix":"Yes",
     "Trend Micro":"Yes",
     "Uptycs":"Yes",
-    "WatchGuard":"Yes"
+    "WatchGuard":"Yes",
+    "XinpingEDR":"Yes"
   },
   {
     "Telemetry Feature Category":null,
